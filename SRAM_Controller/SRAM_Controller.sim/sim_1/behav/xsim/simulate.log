@@ -1,0 +1,5 @@
+Vivado Simulator 2018.1
+Time resolution is 1 ps
+Read Addr 10 = zz
+Read Addr 20 = zz
+$finish called at time : 145 ns : File "C:/Users/preet/Desktop/Industrial_project/SRAM_Controller/SRAM_Controller.srcs/sim_1/new/sram_controller_tb.v" Line 148

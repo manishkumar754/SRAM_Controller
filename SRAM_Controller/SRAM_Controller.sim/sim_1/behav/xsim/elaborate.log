@@ -1,0 +1,13 @@
+Vivado Simulator 2018.1
+Copyright 1986-1999, 2001-2017 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.1/bin/unwrapped/win64.o/xelab.exe -wto 902f9d6b88424a038f036d3fb9cf6693 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot sram_controller_tb_behav xil_defaultlib.sram_controller_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.sram_controller
+Compiling module xil_defaultlib.sram_controller_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot sram_controller_tb_behav
